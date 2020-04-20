@@ -12,6 +12,10 @@ npm install
 
 TODO
 
+## Customization
+
+### [Front end](front-end.md)
+
 
 
 
