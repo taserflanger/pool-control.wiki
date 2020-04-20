@@ -12,4 +12,13 @@ A reducer is the only thing to implement in order for a new button or UI-compone
 
 In the scope of the reducer, you have access to the `value` argument, which is just the value sent by the UI-component (e.g. a Button (which default mode is toggle) will alternatively send `true` and `false`). Note that if you don't implement any listener, you will of course have a useless UI-component, but the value of that component will still be stored in the serverState and loaded at each server restart even if you delete the component afterwards.
 
-you can use the global mcp_api to talk with the MCP_23017, or the MODBUS_api to add requests on the MODBUS STACK. (work in progress)
+you can use the global mcp_api to talk with the MCP_23017, or the modbus_api to add requests on the MODBUS stack. (work in progress)
+
+# API's
+
+## ModbusRTU (RS485) (described behavior is currently only accessible in the *Modbus* branch)
+
+you can access this api anywhere through the global variable modbus_api. You cannot directly send a r/w request to the modbus because there exists a minimal timeout between communications in order for them to be stable. Hence the api implements a priority based queue, in which one can accumulate every instruction so they get executed. Instructions of lower priority get executed first, and in the order they come in.
+
+
+
