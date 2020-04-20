@@ -12,4 +12,4 @@ A reducer is the only thing to implement in order for a new button or UI-compone
 
 In the scope of the reducer, you have access to the `value` argument, which is just the value sent by the UI-component (e.g. a Button (which default mode is toggle) will alternatively send `true` and `false`). Note that if you don't implement any listener, you will of course have a useless UI-component, but the value of that component will still be stored in the serverState and loaded at each server restart even if you delete the component afterwards.
 
-you can use the global mcp_api to talk with the MCP_23017, or the MODBUS_api to add requests on the MODBUS STACK.
+you can use the global mcp_api to talk with the MCP_23017, or the MODBUS_api to add requests on the MODBUS STACK. (work in progress)
