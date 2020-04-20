@@ -14,7 +14,7 @@ TODO
 
 ## Customization
 
-### [Front end](front-end.md)
+### [Front end](Front-End)
 
 
 
