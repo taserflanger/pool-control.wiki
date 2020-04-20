@@ -28,6 +28,6 @@ pool = {
 }
 ```
 
-Once the interface is setup, it's time to implement a reducer in the backend script to handle the event emitted by the browser, that the server currently not supports. In order for the (raspberry) server to recieve the events, you have to provide it's local IPv4 address in `/src/index.js`.
+Once the interface is setup, it's time to implement a reducer in the [backend](Back-end) to handle the event emitted by the browser, that the server currently not supports. In order for the (raspberry) server to recieve the events, you have to provide it's local IPv4 address in `/src/index.js`.
 
 Now you can run the server on the raspberry or on any machine using `node server`
